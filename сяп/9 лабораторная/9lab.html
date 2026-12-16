@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа №9</title>
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="header__title">MusicStream</h1>
+    </header>
+    <section class="toolbar">
+        <input type="search" id="search" placeholder="Поиск по названию или исполнителю">
+        <select id="genre-filter">
+            <option value="">Все жанры</option>
+            <option value="Hip-Hop">Hip-Hop</option>
+            <option value="Rap">Rap</option>
+            <option value="Pop">Pop</option>
+        </select>
+        <select id="sort">
+            <option value="title">По названию</option>
+            <option value="artist">По исполнителю</option>
+            <option value="duration">По длительности</option>
+        </select>
+    </section>
+    <main class="layout">
+        <section class="panel">
+            <h2>Каталог</h2>
+            <p id="catalog-count" class="panel__stats"></p>
+            <div id="catalog" class="catalog"></div>
+        </section>
+
+        <section class="panel">
+            <h2>Мой плейлист</h2>
+            <p id="playlist-info" class="panel__stats"></p>
+            <ul id="playlist" class="playlist" style="list-style: none"></ul>
+        </section>
+    </main>
+    <footer class="player" id="player">
+        <span id="now-playing">Ничего не играет</span>
+        <div class="player__controls">
+            <button type="button">⏮</button>
+            <button type="button">▶</button>
+            <button type="button">⏭</button>
+        </div>
+        <input type="range" min="0" max="100" value="50">
+    </footer>
+    <script src="9lab.js"></script>
+</body>
+
+</html>

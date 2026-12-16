@@ -1,0 +1,24 @@
+{
+  "Name": "Technological University",
+  "Address": "Sverdlova 13",
+  "Students": [
+    {
+      "Name": "Ivan Petrov",
+      "Group": "PI-6",
+      "Grades": [
+        5,
+        4,
+        5
+      ]
+    },
+    {
+      "Name": "Petr Ivanov",
+      "Group": "PI-7",
+      "Grades": [
+        5,
+        5,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="3lab/3lab.vcxproj" Id="f9333680-de16-4e28-9ecd-0833dacd5812" />
+  <Project Path="server/server.vcxproj" Id="d47eee33-4ae1-485b-9bd9-29d2187494fa" />
+</Solution>

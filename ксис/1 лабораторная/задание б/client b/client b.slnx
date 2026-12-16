@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="client b/client b.vcxproj" Id="e522f770-38cc-43eb-ae03-d78a5c2c747f" />
+</Solution>
