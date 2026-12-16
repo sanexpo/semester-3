@@ -1,0 +1,25 @@
+﻿  stdafx.cpp
+  Error.cpp
+  In.cpp
+E:\пи\2 курс\кпо\14 лабораторная\SE_Lab14\SE_Lab14\In.cpp(13,9): error C4996: 'wcstombs': This function or variable may be unsafe. Consider using wcstombs_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (компиляция исходного файла "/In.cpp")
+  
+  Log.cpp
+E:\пи\2 курс\кпо\14 лабораторная\SE_Lab14\SE_Lab14\Log.cpp(17,9): error C4996: 'wcstombs': This function or variable may be unsafe. Consider using wcstombs_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (компиляция исходного файла "/Log.cpp")
+  
+E:\пи\2 курс\кпо\14 лабораторная\SE_Lab14\SE_Lab14\Log.cpp(62,9): error C4996: 'wcstombs': This function or variable may be unsafe. Consider using wcstombs_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (компиляция исходного файла "/Log.cpp")
+  
+E:\пи\2 курс\кпо\14 лабораторная\SE_Lab14\SE_Lab14\Log.cpp(84,9): error C4996: 'wcstombs': This function or variable may be unsafe. Consider using wcstombs_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (компиляция исходного файла "/Log.cpp")
+  
+E:\пи\2 курс\кпо\14 лабораторная\SE_Lab14\SE_Lab14\Log.cpp(85,9): error C4996: 'wcstombs': This function or variable may be unsafe. Consider using wcstombs_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (компиляция исходного файла "/Log.cpp")
+  
+E:\пи\2 курс\кпо\14 лабораторная\SE_Lab14\SE_Lab14\Log.cpp(86,9): error C4996: 'wcstombs': This function or variable may be unsafe. Consider using wcstombs_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (компиляция исходного файла "/Log.cpp")
+  
+  Parm.cpp
+  SE_Lab14.cpp
+  Создание кода...

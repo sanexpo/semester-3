@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\пи\\2 курс\\кпо\\15 лабораторная\\se_lab15\\se_lab15\\out.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "e:\\пи\\2 курс\\кпо\\15 лабораторная\\se_lab15\\se_lab15\\in.h",
+            "e:\\пи\\2 курс\\кпо\\15 лабораторная\\se_lab15\\se_lab15\\parm.h",
+            "e:\\пи\\2 курс\\кпо\\15 лабораторная\\se_lab15\\se_lab15\\error.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

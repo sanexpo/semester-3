@@ -1,0 +1,89 @@
+Microsoft (R) Macro Assembler (x64) Version 14.51.36260.0   10/18/26 19:25:54
+asm01.asm						     Page 1 - 1
+
+
+				.586P                                   ; система команд(процессор Pentium)
+asm01.asm(1) : error A2008:syntax error : .
+				.MODEL FLAT, STDCALL                    ; модель памяти, соглашение о вызовах
+asm01.asm(2) : error A2008:syntax error : .
+				includelib kernel32.lib                 ; компановщику: компановать с kernel32
+
+				ExitProcess PROTO : DWORD               ; прототип функции для завершения процесса Windows
+				MessageBoxA PROTO : DWORD, : DWORD, : DWORD, : DWORD ; прототип API-функции MessageBoxA
+
+				.STACK 4096                             ; выделение стека
+asm01.asm(8) : error A2008:syntax error : .
+
+ 00000000			.CONST                                  ; сегмент констант
+
+ 00000000			.DATA                                   ; сегмент данных
+ = 00000000			MB_OK   EQU 0                           ; EQU определяет константу
+ 00000000 D0 9C D0 BE D1	STR1    DB "Моя первая программа", 0    ; строка, первый элемент данные + нулевой бит
+	   8F 20 D0 BF D0
+	   B5 D1 80 D0 B2
+	   D0 B0 D1 8F 20
+	   D0 BF D1 80 D0
+	   BE D0 B3 D1 80
+	   D0 B0 D0 BC D0
+	   BC D0 B0 00
+ 00000027 D0 9F D1 80 D0	STR2    DB "Привет всем!", 0            ; строка, первый элемент данные + нулевой бит
+	   B8 D0 B2 D0 B5
+	   D1 82 20 D0 B2
+	   D1 81 D0 B5 D0
+	   BC 21 00
+ 0000003E 00000000		HW      DD ?                            ; двойное слово длиной 4 байта, неинициализировано
+
+ 00000000			.CODE                                   ; сегмент кода
+
+ 00000000			main PROC                               ; точка входа main
+ 00000000			START:                                  ; метка
+ 00000000  6A 00		        PUSH    MB_OK
+				        PUSH    OFFSET STR1
+asm01.asm(23) : error A2070:invalid instruction operands
+				        PUSH    OFFSET STR2
+asm01.asm(24) : error A2070:invalid instruction operands
+				        PUSH    HW
+asm01.asm(25) : error A2070:invalid instruction operands
+ 00000002  E8 00000000 E	        CALL    MessageBoxA             ; вызов функции
+
+ 00000007  6A FF		        push - 1                        ; код возврата процесса Windows(параметр ExitProcess)
+ 00000009  E8 00000000 E	        call ExitProcess                ; так завершается любой процесс Windows
+ 0000000E			main ENDP                               ; конец процедуры
+
+				end main                                ; конец модуля main
+asm01.asm(32) : error A2008:syntax error : main
+asm01.asm(32) : error A2088:END directive required at end of file
+Microsoft (R) Macro Assembler (x64) Version 14.51.36260.0   10/18/26 19:25:54
+asm01.asm						     Symbols 2 - 1
+
+
+
+
+Segments:
+
+                N a m e                  Length   Align   Class
+
+CONST  . . . . . . . . . . . . .	 00000000 16	  'CONST'	 ReadOnly
+
+
+Procedures, parameters, and locals:
+
+                N a m e                 Type     Value    Attr
+
+ExitProcess  . . . . . . . . . .	P 	 00000000 Length= 00000000 External
+MessageBoxA  . . . . . . . . . .	P 	 00000000 Length= 00000000 External
+main . . . . . . . . . . . . . .	P 	 00000000 _TEXT	Length= 0000000E Public
+  START  . . . . . . . . . . . .	L 	 00000000 _TEXT	
+
+
+Symbols:
+
+                N a m e                 Type     Value    Attr
+
+HW . . . . . . . . . . . . . . .	DWord	 0000003E _DATA	
+MB_OK  . . . . . . . . . . . . .	Number	 00000000h   
+STR1 . . . . . . . . . . . . . .	Byte	 00000000 _DATA	
+STR2 . . . . . . . . . . . . . .	Byte	 00000027 _DATA	
+
+	   0 Warnings
+	   8 Errors

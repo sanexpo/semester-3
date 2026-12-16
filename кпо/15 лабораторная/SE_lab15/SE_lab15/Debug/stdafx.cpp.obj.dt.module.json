@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Debug\\stdafx.obj",
+            "outputs": [
+                "Debug\\stdafx.cpp.obj.dt.module.json",
+                "Debug\\stdafx.cpp.obj.dt.d.json",
+                "Debug\\SE_lab15.pch"
+            ],
+            "requires": []
+        }
+    ]
+}

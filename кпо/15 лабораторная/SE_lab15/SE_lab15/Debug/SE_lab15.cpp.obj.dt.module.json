@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Debug\\SE_lab15.obj",
+            "outputs": [
+                "Debug\\SE_lab15.cpp.obj.dt.module.json",
+                "Debug\\SE_lab15.cpp.obj.dt.d.json",
+                "Debug\\SE_lab15.pch"
+            ],
+            "requires": []
+        }
+    ]
+}

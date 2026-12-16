@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Debug\\out.obj",
+            "outputs": [
+                "Debug\\out.cpp.obj.dt.module.json",
+                "Debug\\out.cpp.obj.dt.d.json",
+                "Debug\\SE_lab15.pch"
+            ],
+            "requires": []
+        }
+    ]
+}
