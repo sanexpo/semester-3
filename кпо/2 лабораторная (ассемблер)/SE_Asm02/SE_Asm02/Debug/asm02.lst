@@ -1,0 +1,96 @@
+Microsoft (R) Macro Assembler Version 14.51.36260.0	    11/04/26 13:57:25
+asm02.asm						     Page 1 - 1
+
+
+				.586P
+				.MODEL FLAT, STDCALL
+				includelib kernel32.lib
+				includelib user32.lib
+
+				ExitProcess PROTO : DWORD
+				MessageBoxA PROTO : DWORD, : DWORD, : DWORD, : DWORD
+
+				.STACK 4096
+
+ 00000000			.CONST
+ = 00000000			MB_OK EQU 0
+
+ 00000000			.DATA
+ 00000000 00000003		a DWORD 3
+ 00000004 00000004		b DWORD 4
+ 00000008 00000000		sum DWORD ?
+
+ 0000000C D0 E5 E7 F3 EB	MSG BYTE "Результат сложения = "
+	   FC F2 E0 F2 20
+	   F1 EB EE E6 E5
+	   ED E8 FF 20 3D
+	   20
+ 00000021 00			DIGIT BYTE ?
+ 00000022  00				  BYTE 0
+ 00000023 61 73 6D 30 32	CAPT BYTE "asm02", 0
+	   00
+
+ 00000000			.CODE
+ 00000000			main PROC
+ 00000000  A1 00000000 R		mov eax, a
+ 00000005  03 05 00000004 R		add eax, b
+ 0000000B  A3 00000008 R		mov sum, eax
+
+ 00000010  04 30			add al, '0'
+ 00000012  A2 00000021 R		mov DIGIT, al
+
+					INVOKE MessageBoxA, 0, OFFSET MSG, OFFSET CAPT, MB_OK
+
+ 0000002A  6A 00			push 0
+ 0000002C  E8 00000000 E		call ExitProcess
+ 00000031			main ENDP
+				end main
+Microsoft (R) Macro Assembler Version 14.51.36260.0	    11/04/26 13:57:25
+asm02.asm						     Symbols 2 - 1
+
+
+
+
+Segments and Groups:
+
+                N a m e                 Size     Length   Align   Combine Class
+
+CONST  . . . . . . . . . . . . .	32 Bit	 00000000 Para	  Public  'CONST'	 ReadOnly
+FLAT . . . . . . . . . . . . . .	GROUP
+STACK  . . . . . . . . . . . . .	32 Bit	 00001000 Para	  Stack	  'STACK'	 
+_DATA  . . . . . . . . . . . . .	32 Bit	 00000029 Para	  Public  'DATA'	
+_TEXT  . . . . . . . . . . . . .	32 Bit	 00000031 Para	  Public  'CODE'	
+
+
+Procedures, parameters, and locals:
+
+                N a m e                 Type     Value    Attr
+
+ExitProcess  . . . . . . . . . .	P Near	 00000000 FLAT	Length= 00000000 External STDCALL
+MessageBoxA  . . . . . . . . . .	P Near	 00000000 FLAT	Length= 00000000 External STDCALL
+main . . . . . . . . . . . . . .	P Near	 00000000 _TEXT	Length= 00000031 Public STDCALL
+
+
+Symbols:
+
+                N a m e                 Type     Value    Attr
+
+@CodeSize  . . . . . . . . . . .	Number	 00000000h   
+@DataSize  . . . . . . . . . . .	Number	 00000000h   
+@Interface . . . . . . . . . . .	Number	 00000003h   
+@Model . . . . . . . . . . . . .	Number	 00000007h   
+@code  . . . . . . . . . . . . .	Text   	 _TEXT
+@data  . . . . . . . . . . . . .	Text   	 FLAT
+@fardata?  . . . . . . . . . . .	Text   	 FLAT
+@fardata . . . . . . . . . . . .	Text   	 FLAT
+@stack . . . . . . . . . . . . .	Text   	 FLAT
+CAPT . . . . . . . . . . . . . .	Byte	 00000023 _DATA	
+DIGIT  . . . . . . . . . . . . .	Byte	 00000021 _DATA	
+MB_OK  . . . . . . . . . . . . .	Number	 00000000h   
+MSG  . . . . . . . . . . . . . .	Byte	 0000000C _DATA	
+a  . . . . . . . . . . . . . . .	DWord	 00000000 _DATA	
+b  . . . . . . . . . . . . . . .	DWord	 00000004 _DATA	
+sum  . . . . . . . . . . . . . .	DWord	 00000008 _DATA	
+
+	   0 Warnings
+	   0 Errors

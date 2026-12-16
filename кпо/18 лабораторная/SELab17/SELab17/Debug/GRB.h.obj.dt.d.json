@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\пи\\2 курс\\кпо\\18 лабораторная\\selab17\\selab17\\grb.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "e:\\пи\\2 курс\\кпо\\18 лабораторная\\selab17\\selab17\\error.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SE_Asm02/SE_Asm02.vcxproj" Id="a91c9a1f-4794-430a-8bf3-b7cb6cd69117" />
+</Solution>

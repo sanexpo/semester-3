@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Debug\\SELab20.obj",
+            "outputs": [
+                "Debug\\SELab20.cpp.obj.dt.module.json",
+                "Debug\\SELab20.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

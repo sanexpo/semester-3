@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SELab17/SELab17.vcxproj" Id="63973e10-5fbd-43af-9349-a0d36643373c" />
+</Solution>

@@ -1,0 +1,5 @@
+﻿  Assembling asm03.asm...
+asm03.asm(1): error A2008: syntax error : .
+asm03.asm(2): error A2008: syntax error : .
+asm03.asm(4): fatal error A1000: cannot open file : user32.lib
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\BuildCustomizations\masm.targets(70,5): error MSB3721: выход из команды "ml64.exe /c /nologo /Zi /Fo"x64\Debug\asm03.obj" /W3 /errorReport:prompt  /Taasm03.asm" с кодом "1".

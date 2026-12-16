@@ -1,0 +1,13 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\пи\\2 курс\\кпо\\19 лабораторная\\selab19\\se_asm01d\\se_asm01d.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "e:\\пи\\2 курс\\кпо\\19 лабораторная\\selab19\\se_asm01d\\pch.h",
+            "e:\\пи\\2 курс\\кпо\\19 лабораторная\\selab19\\se_asm01d\\framework.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

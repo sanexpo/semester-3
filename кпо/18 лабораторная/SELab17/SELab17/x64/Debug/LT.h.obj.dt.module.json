@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\LT.obj",
+            "outputs": [
+                "x64\\Debug\\LT.h.obj.dt.module.json",
+                "x64\\Debug\\LT.h.obj.dt.d.json",
+                "x64\\Debug\\SELab17.pch"
+            ],
+            "requires": []
+        }
+    ]
+}

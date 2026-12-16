@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\пи\\2 курс\\кпо\\18 лабораторная\\selab17\\selab17\\lex.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "e:\\пи\\2 курс\\кпо\\18 лабораторная\\selab17\\selab17\\lt.h",
+            "e:\\пи\\2 курс\\кпо\\18 лабораторная\\selab17\\selab17\\it.h",
+            "e:\\пи\\2 курс\\кпо\\18 лабораторная\\selab17\\selab17\\in.h",
+            "e:\\пи\\2 курс\\кпо\\18 лабораторная\\selab17\\selab17\\parm.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

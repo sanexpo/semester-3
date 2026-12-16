@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Debug\\DataDeserializer.obj",
+            "outputs": [
+                "Debug\\DataDeserializer.cpp.obj.dt.module.json",
+                "Debug\\DataDeserializer.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

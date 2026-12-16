@@ -1,0 +1,16 @@
+﻿  Error.cpp
+  FST.cpp
+  GRB.cpp
+  In.cpp
+  IT.cpp
+  Lex.cpp
+  Log.cpp
+  LT.cpp
+  MFST.cpp
+E:\пи\2 курс\кпо\18 лабораторная\SELab17\SELab17\MFST.cpp(241,72): warning C4267: =: преобразование из "size_t" в "short"; возможна потеря данных
+  Out.cpp
+  Parm.cpp
+  SELab18.cpp
+  stdafx.cpp
+  Создание кода...
+  SELab17.vcxproj -> E:\пи\2 курс\кпо\18 лабораторная\SELab17\Debug\SELab18.exe

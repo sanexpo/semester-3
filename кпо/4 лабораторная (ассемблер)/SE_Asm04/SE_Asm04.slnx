@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DataAsm/DataAsm.vcxproj" Id="8dfee29f-801d-46f0-acc9-481deaad853a" />
+  <Project Path="DataDeserializer/DataDeserializer.vcxproj" Id="f9beb9b8-9658-42f5-bc63-5512134de628" />
+  <Project Path="DataSerializer/DataSerializer.vcxproj" Id="529e0b61-d6b2-40b5-a531-04f16e9eec00" />
+</Solution>

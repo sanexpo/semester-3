@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SE_asm01/SE_asm01.vcxproj" Id="b95ced51-29a4-473e-8225-fb8fb92a9e7d" />
+  <Project Path="SE_asm01a/SE_asm01a.vcxproj" Id="beb10ca5-8104-4130-88f2-4bd506847b98" />
+  <Project Path="SE_asm01b/SE_asm01b.vcxproj" Id="3335c76e-f982-4c21-ac89-58ce0272de2e" />
+  <Project Path="SE_asm01d/SE_asm01d.vcxproj" Id="f2e66851-4166-4e39-9445-d21d0659976e" />
+  <Project Path="SE_asm01e/SE_asm01e.vcxproj" Id="43f4edfb-9679-4671-8108-3bf15f647812" />
+  <Project Path="SE_asm01с/SE_asm01с.vcxproj" Id="d5876d45-a20e-4550-bf64-e80aa95c7349" />
+</Solution>

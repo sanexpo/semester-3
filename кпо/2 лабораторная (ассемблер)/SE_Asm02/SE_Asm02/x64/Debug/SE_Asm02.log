@@ -1,0 +1,10 @@
+﻿  Assembling asm02.asm...
+asm02.asm(1): error A2008: syntax error : .
+asm02.asm(2): error A2008: syntax error : .
+asm02.asm(9): error A2008: syntax error : .
+asm02.asm(33): error A2008: syntax error : MessageBoxA
+asm02.asm(38): error A2008: syntax error : main
+asm02.asm(38): error A2088: END directive required at end of file
+asm02.asm(30): error A2006: undefined symbol : a1
+asm02.asm(31): error A2006: undefined symbol : a1
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\BuildCustomizations\masm.targets(70,5): error MSB3721: выход из команды "ml64.exe /c /nologo /Zi /Fo"x64\Debug\asm02.obj" /W3 /errorReport:prompt  /Taasm02.asm" с кодом "1".
