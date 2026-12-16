@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="8lab/8lab.vcxproj" Id="89667adb-2128-4636-95f3-e855baeec04b" />
+</Solution>
