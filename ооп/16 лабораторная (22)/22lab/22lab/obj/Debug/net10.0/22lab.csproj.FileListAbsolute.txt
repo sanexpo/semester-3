@@ -1,0 +1,16 @@
+E:\пи\2 курс\3 сем\ооп\16 лабораторная (22)\22lab\22lab\bin\Debug\net10.0\22lab.exe
+E:\пи\2 курс\3 сем\ооп\16 лабораторная (22)\22lab\22lab\bin\Debug\net10.0\22lab.deps.json
+E:\пи\2 курс\3 сем\ооп\16 лабораторная (22)\22lab\22lab\bin\Debug\net10.0\22lab.runtimeconfig.json
+E:\пи\2 курс\3 сем\ооп\16 лабораторная (22)\22lab\22lab\bin\Debug\net10.0\22lab.runtimeconfig.dev.json
+E:\пи\2 курс\3 сем\ооп\16 лабораторная (22)\22lab\22lab\bin\Debug\net10.0\22lab.dll
+E:\пи\2 курс\3 сем\ооп\16 лабораторная (22)\22lab\22lab\bin\Debug\net10.0\22lab.pdb
+E:\пи\2 курс\3 сем\ооп\16 лабораторная (22)\22lab\22lab\obj\Debug\net10.0\22lab.GeneratedMSBuildEditorConfig.editorconfig
+E:\пи\2 курс\3 сем\ооп\16 лабораторная (22)\22lab\22lab\obj\Debug\net10.0\22lab.AssemblyInfoInputs.cache
+E:\пи\2 курс\3 сем\ооп\16 лабораторная (22)\22lab\22lab\obj\Debug\net10.0\22lab.AssemblyInfo.cs
+E:\пи\2 курс\3 сем\ооп\16 лабораторная (22)\22lab\22lab\obj\Debug\net10.0\22lab.csproj.CoreCompileInputs.cache
+E:\пи\2 курс\3 сем\ооп\16 лабораторная (22)\22lab\22lab\obj\Debug\net10.0\22lab.dll
+E:\пи\2 курс\3 сем\ооп\16 лабораторная (22)\22lab\22lab\obj\Debug\net10.0\refint\22lab.dll
+E:\пи\2 курс\3 сем\ооп\16 лабораторная (22)\22lab\22lab\obj\Debug\net10.0\22lab.pdb
+E:\пи\2 курс\3 сем\ооп\16 лабораторная (22)\22lab\22lab\obj\Debug\net10.0\22lab.genruntimeconfig.cache
+E:\пи\2 курс\3 сем\ооп\16 лабораторная (22)\22lab\22lab\obj\Debug\net10.0\ref\22lab.dll
+E:\пи\2 курс\3 сем\ооп\16 лабораторная (22)\22lab\22lab\obj\Debug\net10.0\22lab.csproj.Up2Date

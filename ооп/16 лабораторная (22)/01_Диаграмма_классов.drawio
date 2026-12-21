@@ -1,0 +1,288 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device" compressed="false">
+  <diagram name="Диаграмма классов" id="mail-uml-01">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Sender" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;shadow=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="140" y="183" width="570" height="212" as="geometry" />
+        </mxCell>
+        <mxCell id="Sender-class" value="Sender" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=center;verticalAlign=middle;fontSize=25;fontStyle=1;" vertex="1" parent="Sender">
+          <mxGeometry x="0" y="0" width="570" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="Sender-attr" edge="1" parent="Sender" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="52" as="sourcePoint" />
+            <mxPoint x="570" y="52" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Sender-attr0" value="- _name: string" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Sender">
+          <mxGeometry x="15" y="60" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Sender-op" edge="1" parent="Sender" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="100" as="sourcePoint" />
+            <mxPoint x="570" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Sender-op0" value="+ Sender(name: string)" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Sender">
+          <mxGeometry x="15" y="108" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Sender-op1" value="+ GetName(): string" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Sender">
+          <mxGeometry x="15" y="140" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Sender-op2" value="+ SendMail(postOffice: PostOffice, recipient: Recipient): int" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Sender">
+          <mxGeometry x="15" y="172" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Recipient" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;shadow=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="1003" y="151" width="570" height="276" as="geometry" />
+        </mxCell>
+        <mxCell id="Recipient-class" value="Recipient" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=center;verticalAlign=middle;fontSize=25;fontStyle=1;" vertex="1" parent="Recipient">
+          <mxGeometry x="0" y="0" width="570" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="Recipient-attr" edge="1" parent="Recipient" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="52" as="sourcePoint" />
+            <mxPoint x="570" y="52" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Recipient-attr0" value="- _name: string" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Recipient">
+          <mxGeometry x="15" y="60" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Recipient-attr1" value="- _address: string" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Recipient">
+          <mxGeometry x="15" y="92" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Recipient-op" edge="1" parent="Recipient" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="132" as="sourcePoint" />
+            <mxPoint x="570" y="132" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Recipient-op0" value="+ Recipient(name: string, address: string)" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Recipient">
+          <mxGeometry x="15" y="140" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Recipient-op1" value="+ GetName(): string" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Recipient">
+          <mxGeometry x="15" y="172" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Recipient-op2" value="+ GetAddress(): string" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Recipient">
+          <mxGeometry x="15" y="204" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Recipient-op3" value="+ ReceiveMail(mail: Mail): void" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Recipient">
+          <mxGeometry x="15" y="236" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Mail" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;shadow=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="571.5" y="475" width="570" height="276" as="geometry" />
+        </mxCell>
+        <mxCell id="Mail-class" value="Mail" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=center;verticalAlign=middle;fontSize=25;fontStyle=1;" vertex="1" parent="Mail">
+          <mxGeometry x="0" y="0" width="570" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="Mail-attr" edge="1" parent="Mail" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="52" as="sourcePoint" />
+            <mxPoint x="570" y="52" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mail-attr0" value="- _sender: Sender" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Mail">
+          <mxGeometry x="15" y="60" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Mail-attr1" value="- _recipient: Recipient" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Mail">
+          <mxGeometry x="15" y="92" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Mail-op" edge="1" parent="Mail" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="132" as="sourcePoint" />
+            <mxPoint x="570" y="132" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mail-op0" value="+ Mail(sender: Sender, recipient: Recipient)" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Mail">
+          <mxGeometry x="15" y="140" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Mail-op1" value="+ GetSender(): Sender" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Mail">
+          <mxGeometry x="15" y="172" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Mail-op2" value="+ GetRecipient(): Recipient" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Mail">
+          <mxGeometry x="15" y="204" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Mail-op3" value="+ GetInfo(): string" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Mail">
+          <mxGeometry x="15" y="236" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="PostOffice" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;shadow=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="140" y="816" width="570" height="276" as="geometry" />
+        </mxCell>
+        <mxCell id="PostOffice-class" value="PostOffice" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=center;verticalAlign=middle;fontSize=25;fontStyle=1;" vertex="1" parent="PostOffice">
+          <mxGeometry x="0" y="0" width="570" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="PostOffice-attr" edge="1" parent="PostOffice" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="52" as="sourcePoint" />
+            <mxPoint x="570" y="52" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PostOffice-attr0" value="- _deliveries: List&lt;Delivery&gt; = new List&lt;Delivery&gt;()" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="PostOffice">
+          <mxGeometry x="15" y="60" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="PostOffice-attr1" value="- _nextNumber: int = 1001" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="PostOffice">
+          <mxGeometry x="15" y="92" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="PostOffice-op" edge="1" parent="PostOffice" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="132" as="sourcePoint" />
+            <mxPoint x="570" y="132" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PostOffice-op0" value="+ AcceptMail(mail: Mail): int" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="PostOffice">
+          <mxGeometry x="15" y="140" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="PostOffice-op1" value="- FindDelivery(number: int): Delivery?" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="PostOffice">
+          <mxGeometry x="15" y="172" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="PostOffice-op2" value="+ TrackMail(number: int): void" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="PostOffice">
+          <mxGeometry x="15" y="204" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="PostOffice-op3" value="+ DeliverMail(number: int): void" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="PostOffice">
+          <mxGeometry x="15" y="236" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Delivery" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;shadow=0;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="1003" y="800" width="570" height="308" as="geometry" />
+        </mxCell>
+        <mxCell id="Delivery-class" value="Delivery" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=center;verticalAlign=middle;fontSize=25;fontStyle=1;" vertex="1" parent="Delivery">
+          <mxGeometry x="0" y="0" width="570" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="Delivery-attr" edge="1" parent="Delivery" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="52" as="sourcePoint" />
+            <mxPoint x="570" y="52" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Delivery-attr0" value="- _mail: Mail" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Delivery">
+          <mxGeometry x="15" y="60" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Delivery-attr1" value="- _trackingNumber: int" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Delivery">
+          <mxGeometry x="15" y="92" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Delivery-attr2" value="- _isDelivered: bool = false" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Delivery">
+          <mxGeometry x="15" y="124" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Delivery-op" edge="1" parent="Delivery" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="164" as="sourcePoint" />
+            <mxPoint x="570" y="164" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Delivery-op0" value="+ Delivery(mail: Mail, trackingNumber: int)" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Delivery">
+          <mxGeometry x="15" y="172" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Delivery-op1" value="+ GetTrackingNumber(): int" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Delivery">
+          <mxGeometry x="15" y="204" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Delivery-op2" value="+ GetStatus(): string" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Delivery">
+          <mxGeometry x="15" y="236" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Delivery-op3" value="+ Deliver(): void" style="text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=left;verticalAlign=middle;fontSize=20;fontStyle=0;" vertex="1" parent="Delivery">
+          <mxGeometry x="15" y="268" width="540" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="sendToOffice" source="Sender" target="PostOffice" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=none;endArrow=open;exitX=0.192982;exitY=1.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.192982;entryY=0.0;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endFill=0;endSize=10;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sendToOffice-text" value="«use»" style="edgeLabel;resizable=0;points=[];fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=center;verticalAlign=middle;fontSize=18;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="sendToOffice">
+          <mxGeometry x="0" y="0" relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sendToRecipient" source="Sender" target="Recipient" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=none;endArrow=open;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endFill=0;endSize=10;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sendToRecipient-text" value="«use»" style="edgeLabel;resizable=0;points=[];fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=center;verticalAlign=middle;fontSize=18;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="sendToRecipient">
+          <mxGeometry x="0" y="0" relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="createLetter" source="Sender" target="Mail" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=none;endArrow=open;exitX=0.87193;exitY=1.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.114912;entryY=0.0;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endFill=0;endSize=10;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="createLetter-text" value="«create»" style="edgeLabel;resizable=0;points=[];fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=center;verticalAlign=middle;fontSize=18;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="createLetter">
+          <mxGeometry x="0" y="0" relative="1" as="geometry">
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="acceptLetter" source="PostOffice" target="Mail" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=none;endArrow=open;exitX=0.540351;exitY=0.0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0;entryY=0.76087;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endFill=0;endSize=10;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="448" y="685" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="acceptLetter-text" value="«use»" style="edgeLabel;resizable=0;points=[];fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=center;verticalAlign=middle;fontSize=18;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="acceptLetter">
+          <mxGeometry x="0" y="0" relative="1" as="geometry">
+            <mxPoint x="0" y="39" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="letterSender" source="Mail" target="Sender" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=none;endArrow=none;exitX=0.0;exitY=0.253623;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.540351;entryY=1.0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="448" y="545" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="letterSender-from" value="0..*" style="edgeLabel;resizable=0;points=[];fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=center;verticalAlign=middle;fontSize=19;" vertex="1" connectable="0" parent="letterSender">
+          <mxGeometry x="-1" y="0" relative="1" as="geometry">
+            <mxPoint x="-27" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="letterSender-to" value="1" style="edgeLabel;resizable=0;points=[];fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=center;verticalAlign=middle;fontSize=19;" vertex="1" connectable="0" parent="letterSender">
+          <mxGeometry x="1" y="0" relative="1" as="geometry">
+            <mxPoint x="-15" y="19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="letterRecipient" source="Mail" target="Recipient" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=none;endArrow=none;exitX=1.0;exitY=0.253623;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.55614;entryY=1.0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1320" y="545" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="letterRecipient-from" value="0..*" style="edgeLabel;resizable=0;points=[];fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=center;verticalAlign=middle;fontSize=19;" vertex="1" connectable="0" parent="letterRecipient">
+          <mxGeometry x="-1" y="0" relative="1" as="geometry">
+            <mxPoint x="27" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="letterRecipient-to" value="1" style="edgeLabel;resizable=0;points=[];fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=center;verticalAlign=middle;fontSize=19;" vertex="1" connectable="0" parent="letterRecipient">
+          <mxGeometry x="1" y="0" relative="1" as="geometry">
+            <mxPoint x="15" y="19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="letterDelivery" source="Mail" target="Delivery" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=none;endArrow=none;exitX=1.0;exitY=0.76087;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.55614;entryY=0.0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1320" y="685" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="letterDelivery-from" value="1" style="edgeLabel;resizable=0;points=[];fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=center;verticalAlign=middle;fontSize=19;" vertex="1" connectable="0" parent="letterDelivery">
+          <mxGeometry x="-1" y="0" relative="1" as="geometry">
+            <mxPoint x="16" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="letterDelivery-to" value="0..*" style="edgeLabel;resizable=0;points=[];fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=center;verticalAlign=middle;fontSize=19;" vertex="1" connectable="0" parent="letterDelivery">
+          <mxGeometry x="1" y="0" relative="1" as="geometry">
+            <mxPoint x="26" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="officeDeliveries" source="PostOffice" target="Delivery" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=0;strokeColor=#000000;strokeWidth=1.6;startArrow=diamond;endArrow=none;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;startFill=1;startSize=14;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="officeDeliveries-from" value="1" style="edgeLabel;resizable=0;points=[];fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=center;verticalAlign=middle;fontSize=19;" vertex="1" connectable="0" parent="officeDeliveries">
+          <mxGeometry x="-1" y="0" relative="1" as="geometry">
+            <mxPoint x="18" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="officeDeliveries-to" value="0..*" style="edgeLabel;resizable=0;points=[];fontFamily=Arial;fontColor=#000000;html=0;spacing=0;align=center;verticalAlign=middle;fontSize=19;" vertex="1" connectable="0" parent="officeDeliveries">
+          <mxGeometry x="1" y="0" relative="1" as="geometry">
+            <mxPoint x="-28" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

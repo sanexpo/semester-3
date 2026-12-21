@@ -408,7 +408,12 @@ function createTrackCard(track) {
   const inPlaylist = myPlaylist.hasItem(track.id);
   addBtn.dataset.action = inPlaylist ? 'remove' : 'add';
   addBtn.textContent = inPlaylist ? "Удалить из плейлиста" : "Добавить в плейлист";
-  card.append(cover, title, artist, album, genre, duration, playBtn, addBtn);
+  const favoriteBtn = document.createElement("button");
+  favoriteBtn.type = "button";
+  favoriteBtn.dataset.action = "favorite";
+  favoriteBtn.disabled = favoriteTrackIds.has(track.id);
+  favoriteBtn.textContent = favoriteBtn.disabled ? "В избранном" : "Добавить в избранное";
+  card.append(cover, title, artist, album, genre, duration, playBtn, addBtn, favoriteBtn);
   return card;
 }
 function renderCatalog(tracks) {
@@ -491,8 +496,18 @@ function handleTrackAction(event)
                 renderPlayer();
             }
             return;
+        case "favorite":
+            if (!track) return;
+            favoriteTrackIds.add(id);
+            updateCatalog();
+            saveState();
+            return;
         case 'add':
-            if (!track || myPlaylist.hasItem(id)) return;
+            if (!track) return;
+            if (myPlaylist.hasItem(id)) {
+                playlistErrorEl.textContent = "Композиция уже добавлена в плейлист";
+                return;
+            }
             myPlaylist.addItem(track);
             break;
         case 'remove':
@@ -508,6 +523,7 @@ function handleTrackAction(event)
     }
     renderPlaylist(myPlaylist);
     updateCatalog();
+    saveState();
 }
 catalogEl.addEventListener('click', handleTrackAction);
 playlistEl.addEventListener('click', handleTrackAction);
@@ -554,7 +570,9 @@ const sortBy = {
 function updateCatalog() {
   const genre = genreEl.value;
   const genreTracks = genre ? filterByGenre(genre)(tracks) : tracks;
-  const filteredTracks = genreTracks.filter(track => track.title.toLowerCase().includes(query) || track.artist.toLowerCase().includes(query));
+  const filteredTracks = genreTracks.filter((track) => {
+  const matchesSearch = track.title.toLowerCase().includes(query) || track.artist.toLowerCase().includes(query);
+  return matchesSearch && (!favoritesOnlyEl.checked || favoriteTrackIds.has(track.id));});
   filteredTracks.sort(sortBy[sortEl.value]);
   renderCatalog(filteredTracks);
 }
@@ -563,7 +581,7 @@ searchEl.addEventListener("input", (event) => {
   updateCatalog();
 });
 genreEl.addEventListener("change", updateCatalog);
-sortEl.addEventListener("change", updateCatalog);
+sortEl.addEventListener("change", () => {updateCatalog(); saveState();});
 
 function debounce(callback, delay) {
   let timerId = null;
@@ -583,15 +601,14 @@ searchEl.addEventListener("input", (event) => {handleSearch(event.target.value);
 
 const volumeEl = document.querySelector("#volume");
 const volumeValueEl = document.querySelector("#volume-value");
-volumeEl.value = player.volume;
-volumeValueEl.textContent = `${player.volume}%`;
 volumeEl.addEventListener("input", () => {
   player.volume = volumeEl.valueAsNumber;
   volumeValueEl.textContent = `${player.volume}%`;
+  saveState();
 });
 
 //1
-const playlistForm = document.querySelector("#playlist-form");
+const playlistForm = document.forms["playlist-form"];
 const playlistErrorEl = document.querySelector("#playlist-error");
 playlistForm.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -622,9 +639,8 @@ function validatePlaylistName(value, currentId) {
     error = "Введите название плейлиста.";
   } else if (name.length < 2 || name.length > 40) {
     error = "Название должно содержать от 2 до 40 символов.";
-  } else if ([...playlists.values()].some((playlist) =>
-    playlist.id !== currentId && playlist.name === name
-  )) {
+  } else if ([...playlists.values()].some((playlist) => playlist.id !== currentId && playlist.name === name)) 
+  {
     error = "Плейлист с таким названием уже существует.";
   }
 
@@ -652,6 +668,7 @@ function activatePlaylist(playlist) {
   player.loadPlaylist(myPlaylist);
   renderPlayer();
   renderPlaylists();
+  saveState();
 }
 activePlaylistEl.addEventListener("change", () => {
   activatePlaylist(playlists.get(Number(activePlaylistEl.value)));
@@ -665,6 +682,7 @@ document.querySelector("#rename-playlist").addEventListener("click", () => {
 
   myPlaylist.name = name;
   renderPlaylists();
+  saveState();
 });
 document.querySelector("#delete-playlist").addEventListener("click", () => {
   playlists.delete(myPlaylist.id);
@@ -673,6 +691,84 @@ document.querySelector("#delete-playlist").addEventListener("click", () => {
 });
 
 //3
+const favoriteTrackIds = new Set();
+const favoritesOnlyEl = document.querySelector("#favorites-only");
+favoritesOnlyEl.addEventListener("change", updateCatalog);
+
+//4
+const STORAGE_KEY = "lab11";
+function saveState() {
+  const state = {
+    playlists: Array.from(playlists.values(), playlist => ({
+      id: playlist.id,
+      name: playlist.name,
+      description: playlist.description,
+      access: playlist.access,
+      trackIds: playlist.items.map(item => item.id)
+    })),
+    favoriteTrackIds: [...favoriteTrackIds],
+    activePlaylistId: myPlaylist.id,
+    volume: player.volume,
+    sort: sortEl.value
+  };
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+}
+
+//5
+function restorePlaylist(data, catalog) {
+  const playlist = new Playlist(data.id, data.name, data.description, data.access);
+  for (const id of data.trackIds) {
+    const item = catalog.find(item => item.id === id);
+    if (item && !playlist.hasItem(id)) {
+      playlist.addItem(item);
+    }
+  }
+  return playlist;
+}
+function restoreState() {
+  const json = localStorage.getItem(STORAGE_KEY);
+  if (json === null) return;
+  let state;
+  try {
+    state = JSON.parse(json);
+  } catch {
+    return;
+  }
+  if (!Array.isArray(state?.playlists)) return;
+  const catalog = [...tracks, podcast];
+  const restored = new Map();
+  for (const data of state.playlists) {
+    if (!Number.isSafeInteger(data?.id) || typeof data.name !== "string" || !data.name.trim() || !Array.isArray(data.trackIds)) continue;
+    const playlist = restorePlaylist(data, catalog);
+    restored.set(playlist.id, playlist);
+  }
+  if (restored.size > 0) {
+    playlists.clear();
+    for (const [id, playlist] of restored) {
+      playlists.set(id, playlist);
+      nextPlaylistId = Math.max(nextPlaylistId, id + 1);
+    }
+    myPlaylist = playlists.get(state.activePlaylistId) ?? playlists.values().next().value;
+  }
+  if (Array.isArray(state.favoriteTrackIds)) {
+    favoriteTrackIds.clear();
+    for (const id of state.favoriteTrackIds) {
+      if (tracks.some(track => track.id === id)) {
+        favoriteTrackIds.add(id);
+      }
+    }
+  }
+  if (Number.isInteger(state.volume) && state.volume >= 0 && state.volume <= 100) {
+    player.volume = state.volume;
+  }
+  if (Object.hasOwn(sortBy, state.sort)) {
+    sortEl.value = state.sort;
+  }
+}
+restoreState();
+
+volumeEl.value = player.volume;
+volumeValueEl.textContent = `${player.volume}%`;
 
 player.loadPlaylist(myPlaylist);
 renderPlayer();
